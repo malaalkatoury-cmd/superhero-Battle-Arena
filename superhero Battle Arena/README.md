@@ -19,4 +19,4 @@ The project includes three heroes:
 ## Battle Logic
 Each hero introduces themselves, performs an attack, and can heal using two methods:
 - Heal() which restores 20 HP
-- Heal(int amount) which restores a custom amount
+- Heal(int amount) which restores a custom amount 
